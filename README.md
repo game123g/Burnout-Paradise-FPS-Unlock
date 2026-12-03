@@ -34,7 +34,7 @@ FPSLimit=120
 VSync=1
 ```
 
-| Key | Accepted Values | Description |
+| Key | Values | Description |
 | :--- | :--- | :--- |
 | `FPSLimit` | `60` - `120` | Target maximum frame rate (default: `120`). |
 | `VSync` | `0` or `1` | `1` enables `D3DPRESENT_INTERVAL_ONE` (VSync); `0` enables `D3DPRESENT_INTERVAL_IMMEDIATE`. |
