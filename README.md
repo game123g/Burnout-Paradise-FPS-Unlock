@@ -71,7 +71,7 @@ All patches are applied dynamically in memory at startup targeting **BurnoutPara
 
 ---
 
-## Building from Source (Arch Linux / MinGW-w64)
+## Building from Source (Arch Linux and MinGW-w64)
 
 ### 1. Install Dependencies
 ```bash
