@@ -10,7 +10,7 @@ This project was made with assistance from Google Gemini.
 
 ## Installation
 
-1. Place `dinput8.dll` and `dinput8.ini` into your **Burnout Paradise** root directory (in the same folder as `BurnoutParadise.exe`).
+Place `dinput8.dll` and `dinput8.ini` into your **Burnout Paradise** root directory (in the same folder as `BurnoutParadise.exe`).
 
 ### Linux (Wine and Proton)
 Set Wine or Proton to load the local `dinput8.dll` wrapper before falling back to the built-in library:
